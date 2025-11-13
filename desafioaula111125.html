@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Prático - 11/11/2025</title>
+    <link rel="stylesheet" href="desafioaula1125.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>API RandomUser</h1>
+            <p>Clique na foto de um usuário para ver mais detalhes</p>
+        </header>
+
+        <div id="users-container" class="users-grid">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Carregando usuários...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="user-details-panel" id="user-details-panel">
+        <div class="panel-header">
+            <h2 class="panel-title">Detalhes do Usuário</h2>
+            <button class="close-btn" id="close-panel-btn">&times;</button>
+        </div>
+        <div class="panel-content" id="panel-content">
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="desafioaula1125.js"></script>
+</body>
+</html>
